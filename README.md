@@ -28,7 +28,7 @@ torchvision downloads CIFAR-100 to `./datasets` on the first run. Set `--dataroo
 
 ## Train: Split CIFAR-100 (10 tasks)
 
-For 32×32 CIFAR-100 images, use an 8×8 final average pooling kernel in [`models/resnet.py`](models/resnet.py#L181).
+For CIFAR-100:
 
 ```bash
 python -u main.py --gpuid 0 --dataset CIFAR100 --dataroot ./datasets \
